@@ -1,0 +1,53 @@
+KẾ HOẠCH TÀI CHÍNH
+Tính số tiền khách hàng trả mỗi tháng
+Nhập giá căn hộ, vốn tự có và số tiền khách hàng muốn trả mỗi tháng. Bạn sẽ có khoản trả tháng đầu, lịch trả nợ theo năm, tổng tiền lãi và số tiền còn lại sau khi trả nợ.
+Tính khoản trả
+Kết quả tính khoản trả
+Giá căn hộ
+Vốn tự có
+Số tiền vay
+Thời hạn vay
+Lãi suất (%/năm)
+Khoản trả tháng đầu
+Khoản trả hằng tháng
+Tổng tiền lãi
+Số tiền còn lại sau khi trả nợ
+Lịch trả nợ theo năm
+Năm
+Tiền gốc
+Tiền lãi
+Dư nợ cuối năm
+Kết quả chỉ để tham khảo. Lãi suất và khoản trả thực tế do ngân hàng quyết định.
+Xem cách tính
+Kết quả tính theo lãi suất %/năm và thời hạn bạn nhập, chưa gồm phí và chưa tính lãi suất thả nổi sau thời gian ưu đãi. Khoản trả hằng tháng thực tế do ngân hàng xác định sau khi thẩm định hồ sơ.
+Sửa thông tin
+Lưu kết quả
+Chia sẻ với khách hàng
+Đang tính khoản trả
+Đã lưu kết quả
+Nhu cầu của tôi
+Thêm nhu cầu tìm mua
+Khu vực
+Loại hình
+Ngân sách
+Diện tích
+Số phòng ngủ
+Cập nhật ngày 28/11/2026
+Đã lưu
+Đã gửi
+Đã tiếp nhận
+Đang được tư vấn
+Chỉ bạn xem được nhu cầu này
+Có 3 căn mới phù hợp
+Xem căn phù hợp
+Gửi nhu cầu
+Sửa
+Xoá
+Chưa nhập
+Chưa có nhu cầu nào
+Thêm nhu cầu tìm mua để môi giới gợi ý căn phù hợp.
+Đã gửi nhu cầu
+Xoá nhu cầu này?
+Nhu cầu và các căn đã gợi ý sẽ bị xoá vĩnh viễn.
+Xoá nhu cầu
+Giữ lại
