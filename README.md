@@ -1,5 +1,13 @@
 # OneHub UX writing skill
 
+## Dành cho PO: cài skill
+
+1. Tải bản mới nhất: [dist/onehub-ux-writing.zip](dist/onehub-ux-writing.zip) (bấm vào file, rồi bấm nút tải xuống).
+2. Trên claude.ai, vào Settings, mục Skills, tải file zip lên và bật skill **onehub-ux-writing**. Nếu đã cài bản cũ, xoá bản cũ trước.
+3. Dùng: nhờ Claude viết chữ cho một màn (nói rõ portal), hoặc dán chữ có sẵn và gõ “rà chữ”.
+
+Khi skill được cập nhật, tải lại file zip ở link trên và cài lại. Lịch sử thay đổi xem ở mục Commits.
+
 Skill giúp chữ trên giao diện OneHub (Agent Portal, Customer Portal, Operations Portal) đọc tự nhiên bằng tiếng Việt, dùng một bộ thuật ngữ thống nhất và luôn có disclaimer ở chỗ cần.
 
 ## Thư mục
@@ -25,7 +33,7 @@ Skill giúp chữ trên giao diện OneHub (Agent Portal, Customer Portal, Opera
    python3 -I evals/run_mechanical.py
    ```
 
-3. Đóng gói và gửi file zip cho PO:
+3. Đóng gói lại file zip, rồi commit và push để PO tải bản mới từ GitHub:
 
    ```bash
    zip -rq dist/onehub-ux-writing.zip onehub-ux-writing -x '.*' '*/.*'
