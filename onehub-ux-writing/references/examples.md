@@ -98,3 +98,25 @@ Các cặp dưới đây lấy từ Customer Portal v1.12 §0J.5. Nhãn “Sau�
 - Sau: Thêm bất động sản
 - Trước: Nhận tư vấn
 - Sau: Gửi yêu cầu tư vấn
+
+## 14. Trạng thái giữ chỗ bị từ chối (Agent Portal · bảng hàng) (chỉ người đọc phát hiện)
+
+- Trước: Bị từ chối do trùng. Khách hàng này đã có yêu cầu giữ chỗ khác ở dự án X.
+- Sau: Bị từ chối do trùng khách hàng. Liên hệ Sàn phân phối để kiểm tra.
+
+Lý do: câu cũ cho môi giới biết khách đang làm việc với nơi khác (lộ dữ liệu của bên khác) và không nói bước tiếp theo. Tên trạng thái đang chờ chốt (`states.md`).
+
+## 15. Thời hạn giữ chỗ (Agent Portal · hộp xác nhận) (chỉ người đọc phát hiện)
+
+- Trước: Nếu được duyệt, căn được giữ trong 24 giờ.
+- Sau: Nếu được duyệt, căn được giữ 24 giờ tính từ lúc duyệt.
+
+Lý do: thời hạn không có mốc tính sẽ thành tranh chấp giữa môi giới và Sàn.
+
+## 16. Số liệu tổng hợp từ môi giới (Developer Portal · thẻ lý do) (chỉ người đọc phát hiện)
+
+- Trước: Lý do khách chưa chốt: Giá cao hơn dự án lân cận · 38%
+- Sau: Giá cao hơn dự án lân cận · 38% số ghi chú
+- Sau: Tổng hợp từ 214 ghi chú của môi giới ở 6 Sàn, cập nhật 08/12/2026
+
+Lý do: chủ đầu tư dùng số này để quyết giá; phải biết phần trăm tính trên cái gì, từ bao nhiêu Sàn, cập nhật lúc nào. Disclaimer cho dữ liệu do môi giới ghi nhận chưa có mẫu: Cần PO quyết, hỏi pháp chế.

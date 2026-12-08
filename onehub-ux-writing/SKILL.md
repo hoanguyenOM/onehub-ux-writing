@@ -1,6 +1,6 @@
 ---
 name: onehub-ux-writing
-description: Viết và rà chữ giao diện (UX writing, microcopy) cho các portal OneHub bằng tiếng Việt tự nhiên, đúng thuật ngữ, có disclaimer. Dùng khi tạo hoặc sửa màn hình, prototype, nhãn nút, tiêu đề, thông báo lỗi, màn hình trống, hộp xác nhận, toast, nội dung OneHub AI, disclaimer; khi PO nói "rà chữ", "sửa văn phong", "check UX writing", "đọc gượng quá", "viết lại cho tự nhiên"; hoặc khi gặp chữ tiếng Việt trên giao diện OneHub (Agent Portal, Customer Portal, Operations Portal). English triggers (UX writing, microcopy, UI copy review, Vietnamese copy, button labels, error messages, empty states, disclaimers, OneHub).
+description: Viết và rà chữ giao diện (UX writing, microcopy) cho các portal OneHub bằng tiếng Việt tự nhiên, đúng thuật ngữ, có disclaimer. Dùng khi tạo hoặc sửa màn hình, prototype, nhãn nút, tiêu đề, thông báo lỗi, màn hình trống, hộp xác nhận, toast, nội dung OneHub AI, disclaimer; khi PO nói "rà chữ", "sửa văn phong", "check UX writing", "đọc gượng quá", "viết lại cho tự nhiên"; hoặc khi gặp chữ tiếng Việt trên giao diện OneHub (Agent Portal, Customer Portal, Operations Portal, Developer Portal). English triggers (UX writing, microcopy, UI copy review, Vietnamese copy, button labels, error messages, empty states, disclaimers, OneHub).
 ---
 
 # OneHub UX writing
@@ -28,10 +28,13 @@ Có hai chế độ: **Viết** (mặc định, mỗi khi tạo hoặc sửa ch�
 | Agent Portal | môi giới đang dùng | “khách hàng” (người mua, bán, thuê), “môi giới” (đồng nghiệp) |
 | Customer Portal | khách hàng đang dùng | “môi giới”, “chuyên gia” khi đúng vai trò |
 | Operations Portal | nhân viên vận hành | “môi giới”, “khách hàng”, “đại lý” |
+| Developer Portal | nhân sự của chủ đầu tư (kinh doanh, marketing, hỗ trợ kinh doanh) | “Sàn” (đơn vị phân phối), “môi giới”, “khách hàng” |
 
 Nền tảng làm gì thì chủ ngữ là “OneHub”. AI là “OneHub AI”. Không dùng “quý khách”, “chúng tôi”, “mình”. Giữa câu viết thường “khách hàng”.
 
-Viết tắt ngành (PN, WC, HĐMB, CCCD, HH) chỉ dùng ở Agent Portal và Operations Portal. Customer Portal viết đầy đủ.
+Viết tắt ngành (PN, WC, HĐMB, CCCD, HH) chỉ dùng ở Agent Portal và Operations Portal. Customer Portal và Developer Portal viết đầy đủ.
+
+Developer Portal: thuật ngữ phân phối sơ cấp (giữ chỗ, bảng hàng, giỏ hàng, Sàn F1, F2, đợt mở bán) đang chờ chốt trong `terms-ui.md`; dùng tên quen trong nghề, ghi vào danh sách thuật ngữ mới, và xếp “Cần PO quyết” khi rà. Màn của chủ đầu tư có số liệu theo từng Sàn hay tổng hợp từ ghi nhận của môi giới thì luôn ghi nguồn và thời điểm cập nhật ngay dưới số; disclaimer cho loại dữ liệu này chưa có mẫu, xếp “Cần PO quyết” và ghi cần hỏi pháp chế.
 
 ## Chế độ Viết
 

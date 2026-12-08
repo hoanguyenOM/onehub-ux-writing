@@ -8,7 +8,7 @@
 
 Khi skill được cập nhật, tải lại file zip ở link trên và cài lại. Lịch sử thay đổi xem ở mục Commits.
 
-Skill giúp chữ trên giao diện OneHub (Agent Portal, Customer Portal, Operations Portal) đọc tự nhiên bằng tiếng Việt, dùng một bộ thuật ngữ thống nhất và luôn có disclaimer ở chỗ cần.
+Skill giúp chữ trên giao diện OneHub (Agent Portal, Customer Portal, Operations Portal, Developer Portal) đọc tự nhiên bằng tiếng Việt, dùng một bộ thuật ngữ thống nhất và luôn có disclaimer ở chỗ cần.
 
 ## Thư mục
 
